@@ -1,0 +1,10 @@
+<!-- Supabase → Authentication → Emails → Templates → Magic link. Subject: Your Break Free sign-in link -->
+<div style="font-family:Arial,Helvetica,sans-serif;background:#f6f4ed;padding:32px 16px;color:#2c2d2c">
+  <div style="max-width:480px;margin:0 auto;background:#ffffff;border-radius:4px;padding:32px">
+    <p style="margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:bold;color:#6b6663">Break Free Worldwide</p>
+    <h1 style="margin:0 0 16px;font-size:26px;line-height:1.2">Sign in to Break Free</h1>
+    <p style="margin:0 0 24px;font-size:15px;line-height:1.5">Tap the button to sign in. No password needed.</p>
+    <p style="margin:0 0 24px"><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=magiclink&next=/" style="display:inline-block;background:#2c2d2c;color:#ebdfce;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:4px">Sign in</a></p>
+    <p style="margin:0;font-size:13px;line-height:1.5;color:#6b6663">This link works once and expires soon. If you didn't ask for it, ignore this email.</p>
+  </div>
+</div>
